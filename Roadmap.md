@@ -13,3 +13,5 @@
 6.Add scoring system.
 etc..
 
+Steps 1 to 4 are the most vital components of the game.
+
